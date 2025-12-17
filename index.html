@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <h1>Quiz App</h1>
+
+  <div id="roleSelection">
+    <button id="adminBtn">Login as Admin</button>
+    <button id="studentBtn">Login as Student</button>
+  </div>
+
+  <div id="adminLogin" class="hidden">
+    <h2>Admin Login</h2>
+    <input type="text" id="adminUser" placeholder="Admin Username" />
+    <input type="password" id="adminPass" placeholder="Admin Password" />
+    <button id="adminLoginBtn">Login</button>
+    <div id="adminLoginStatus"></div>
+  </div>
+
+  <div id="studentLogin" class="hidden">
+    <h2>Student Login</h2>
+    <input type="text" id="studentUser" placeholder="Your Name" />
+    <input type="password" id="studentPass" placeholder="Password" />
+    <input type="password" id="studentConfirm" placeholder="Confirm Password" />
+    <button id="studentLoginBtn">Start</button>
+    <div id="studentLoginStatus"></div>
+  </div>
+
+  <div id="adminArea" class="hidden">
+    <h2>Upload PPTX</h2>
+    <input type="file" id="pptInput" accept=".pptx" />
+    <button id="processBtn">Generate Questions</button>
+    <div id="adminStatus"></div>
+  </div>
+
+  <div id="joinArea" class="hidden">
+    <h2>Welcome, <span id="studentDisplay"></span></h2>
+    <button id="startQuizBtn">Start Quiz</button>
+  </div>
+
+  <div id="quizArea" class="hidden">
+    <h2>Quiz</h2>
+    <form id="quizForm"></form>
+    <button id="submitBtn">Submit Answers</button>
+  </div>
+
+  <div id="resultArea" class="hidden">
+    <h2>Results</h2>
+    <ul id="resultsList"></ul>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
